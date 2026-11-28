@@ -13,6 +13,14 @@ Le montage, l'aperçu et l'export tournent entièrement dans le navigateur (WebG
 WebCodecs). ffmpeg et yt-dlp ne servent qu'autour : préparer les copies d'aperçu
 des rushes 4K, fabriquer les vignettes, et rapporter une vidéo depuis un lien.
 
+Projet personnel réalisé seul (septembre – novembre 2026) : environ 17 000 lignes de JavaScript.
+En repensant le décodage, la lecture d'un rush 4K 60 est passée d'environ 10 à 178 images
+par seconde, et la pose d'un clip sur la timeline de 300 ms à 25 ms.
+
+**Technologies** : JavaScript, WebGL2, WebCodecs, Node.js, ffmpeg, yt-dlp.
+
+![L'éditeur : médias, aperçu, inspecteur et timeline](docs/cutlocal.webp)
+
 ---
 
 ## Installation en un seul fichier (n'importe quel PC Windows)
@@ -1107,3 +1115,7 @@ projects/     (réservé)
   en logiciel (plus lent, qualité identique).
 - Le changement de vitesse modifie la hauteur du son (pas de correction de pitch).
 - Pas de suivi automatique d'objet : le suivi de masque se fait par keyframes.
+
+---
+
+Le détail du projet, avec d'autres captures, est aussi présenté sur mon [portfolio](https://bdidier1.github.io/Portfolio_BUT3/?vue=classique#projets).
